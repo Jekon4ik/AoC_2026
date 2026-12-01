@@ -6,7 +6,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 | Day | Part 1 | Part 2 |
 |----:|:------:|:------:|
-| [01](src/AoC2026/Days/Day01.cs) | | |
+| [01](src/AoC2026/Days/Day01.cs) | ⭐ | ⭐ |
 | [02](src/AoC2026/Days/Day02.cs) | | |
 | [03](src/AoC2026/Days/Day03.cs) | | |
 | [04](src/AoC2026/Days/Day04.cs) | | |
@@ -33,6 +33,7 @@ tests/AoC2026.Tests/
   DayNNTests.cs         example-input tests (xUnit)
 inputs/                 your puzzle inputs (git-ignored)
 new-day.ps1             scaffolds a new day + test
+update-readme.ps1       runs all days and ticks off solved parts in the table above
 ```
 
 ## Daily workflow
@@ -50,6 +51,11 @@ new-day.ps1             scaffolds a new day + test
    dotnet test                                # example tests
    dotnet run --project src/AoC2026 -- 1      # one day against the real input
    dotnet run --project src/AoC2026           # every day that has an input
+   ```
+5. Update the progress table and commit:
+   ```powershell
+   ./update-readme.ps1
+   git add -A; git commit -m "Day NN"; git push
    ```
 
 Puzzle inputs are not committed, as [requested by the AoC author](https://adventofcode.com/2026/about).
