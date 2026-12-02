@@ -7,7 +7,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 | Day | Part 1 | Part 2 |
 |----:|:------:|:------:|
 | [01](src/AoC2026/Days/Day01.cs) | ⭐ | ⭐ |
-| [02](src/AoC2026/Days/Day02.cs) | | |
+| [02](src/AoC2026/Days/Day02.cs) | ⭐ | ⭐ |
 | [03](src/AoC2026/Days/Day03.cs) | | |
 | [04](src/AoC2026/Days/Day04.cs) | | |
 | [05](src/AoC2026/Days/Day05.cs) | | |
