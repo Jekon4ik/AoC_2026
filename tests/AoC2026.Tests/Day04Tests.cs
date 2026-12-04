@@ -6,14 +6,27 @@ public class Day04Tests
 {
     // Paste the example from the puzzle text, then remove the Skip and set the expected answers.
     private const string Example = """
-        paste example here
+        rro??
+        ?g
+        ?g???
+        ??r?????
+        ??g?
+        ??
+        yy?v?o
+        ???v
+        b?g??
+        ?y??v?or
+        ????r?o
+        ??
+        ?????
+        ?r??v?r
         """;
 
     private readonly Day04 _day = new();
 
-    [Fact(Skip = "Day 4 not solved yet")]
-    public void Part1_Example() => Assert.Equal("?", _day.Part1(Example.ReplaceLineEndings("\n"))?.ToString());
+    [Fact]
+    public void Part1_Example() => Assert.Equal("16", _day.Part1(Example.ReplaceLineEndings("\n"))?.ToString());
 
-    [Fact(Skip = "Day 4 not solved yet")]
-    public void Part2_Example() => Assert.Equal("?", _day.Part2(Example.ReplaceLineEndings("\n"))?.ToString());
+    [Fact]
+    public void Part2_Example() => Assert.Equal("16", _day.Part2(Example.ReplaceLineEndings("\n"))?.ToString());
 }
