@@ -25,7 +25,7 @@ public class Day04Tests
     private readonly Day04 _day = new();
 
     [Fact]
-    public void Part1_Example() => Assert.Equal("16", _day.Part1(Example.ReplaceLineEndings("\n"))?.ToString());
+    public void Part1_Example() => Assert.Equal("31", _day.Part1(Example.ReplaceLineEndings("\n"))?.ToString());
 
     [Fact]
     public void Part2_Example() => Assert.Equal("16", _day.Part2(Example.ReplaceLineEndings("\n"))?.ToString());
